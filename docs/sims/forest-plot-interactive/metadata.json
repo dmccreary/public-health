@@ -1,10 +1,12 @@
 {
   "title": "Interactive Forest Plot",
   "description": "Students can read a forest plot, identify each study's contribution (effect size, CI, weight), recognize the pooled estimate diamond, and interpret heterogeneity statistics.",
-  "creator": "Dementia Education Project",
+  "creator": "Introduction to Public Health Project",
   "date": "2026-05-28",
   "subject": [
-    "dementia"
+    "public health",
+    "biostatistics",
+    "forest plot"
   ],
   "type": "Interactive Simulation",
   "format": "text/html",
@@ -14,8 +16,8 @@
   "library": "p5.js",
   "bloomLevel": "Analyze (L4)",
   "bloomVerb": "interpret",
-  "completion_status": "scaffold",
+  "completion_status": "implemented",
   "chapter_number": 5,
-  "chapter_title": "\"Biostatistics: Regression and Advanced Methods\"",
+  "chapter_title": "Biostatistics: Regression and Advanced Methods",
   "chapter_dir": "05-biostatistics-regression"
 }

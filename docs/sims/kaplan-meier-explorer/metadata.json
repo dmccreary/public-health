@@ -1,10 +1,12 @@
 {
   "title": "Kaplan-Meier Survival Curve Explorer",
   "description": "Students can interpret a Kaplan-Meier survival curve, identify median survival for each group, recognize the effect of censoring, and interpret the log-rank test result comparing two groups.",
-  "creator": "Dementia Education Project",
+  "creator": "Introduction to Public Health Project",
   "date": "2026-05-28",
   "subject": [
-    "dementia"
+    "public health",
+    "biostatistics",
+    "Kaplan-Meier survival curve"
   ],
   "type": "Interactive Simulation",
   "format": "text/html",
@@ -14,8 +16,8 @@
   "library": "Chart.js",
   "bloomLevel": "Analyze (L4)",
   "bloomVerb": "compare",
-  "completion_status": "scaffold",
+  "completion_status": "implemented",
   "chapter_number": 5,
-  "chapter_title": "\"Biostatistics: Regression and Advanced Methods\"",
+  "chapter_title": "Biostatistics: Regression and Advanced Methods",
   "chapter_dir": "05-biostatistics-regression"
 }

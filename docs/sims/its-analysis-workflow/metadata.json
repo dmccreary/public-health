@@ -1,10 +1,12 @@
 {
   "title": "Interrupted Time-Series Analysis Workflow",
   "description": "Students can describe each step of an interrupted time-series analysis, identify the four regression coefficients and their interpretations, and recognize threats to validity such as co-interventions and autocorrelation.",
-  "creator": "Dementia Education Project",
+  "creator": "Introduction to Public Health Project",
   "date": "2026-05-28",
   "subject": [
-    "dementia"
+    "public health",
+    "biostatistics",
+    "interrupted time series"
   ],
   "type": "Interactive Simulation",
   "format": "text/html",
@@ -14,8 +16,8 @@
   "library": "p5.js",
   "bloomLevel": "Apply (L3)",
   "bloomVerb": "apply",
-  "completion_status": "scaffold",
+  "completion_status": "implemented",
   "chapter_number": 5,
-  "chapter_title": "\"Biostatistics: Regression and Advanced Methods\"",
+  "chapter_title": "Biostatistics: Regression and Advanced Methods",
   "chapter_dir": "05-biostatistics-regression"
 }

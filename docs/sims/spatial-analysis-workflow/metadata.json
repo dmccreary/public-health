@@ -1,10 +1,12 @@
 {
   "title": "Spatial Analysis Workflow",
   "description": "Spatial Analysis Workflow",
-  "creator": "Dementia Education Project",
+  "creator": "Introduction to Public Health Project",
   "date": "2026-05-28",
   "subject": [
-    "dementia"
+    "public health",
+    "data science",
+    "spatial analysis"
   ],
   "type": "Interactive Simulation",
   "format": "text/html",
@@ -14,8 +16,8 @@
   "library": "p5.js",
   "bloomLevel": "TBD",
   "bloomVerb": "TBD",
-  "completion_status": "scaffold",
+  "completion_status": "implemented",
   "chapter_number": 17,
-  "chapter_title": "\"Data Science Advanced: Spatial Analysis and Machine Learning\"",
+  "chapter_title": "Data Science Advanced: Spatial Analysis and Machine Learning",
   "chapter_dir": "17-data-science-advanced"
 }

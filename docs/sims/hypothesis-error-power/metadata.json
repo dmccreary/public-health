@@ -1,10 +1,13 @@
 {
   "title": "Type I/II Error and Power Visualizer",
   "description": "Students can explain the trade-off between Type I and Type II errors and describe how changing alpha, effect size, and sample size affect statistical power.",
-  "creator": "Dementia Education Project",
+  "creator": "Introduction to Public Health Project",
   "date": "2026-05-28",
   "subject": [
-    "dementia"
+    "public health",
+    "biostatistics",
+    "Type I and Type II error",
+    "statistical power"
   ],
   "type": "Interactive Simulation",
   "format": "text/html",
@@ -14,8 +17,8 @@
   "library": "p5.js",
   "bloomLevel": "Understand (L2)",
   "bloomVerb": "explain",
-  "completion_status": "scaffold",
+  "completion_status": "implemented",
   "chapter_number": 4,
-  "chapter_title": "\"Biostatistics: Statistical Foundations\"",
+  "chapter_title": "Biostatistics: Statistical Foundations",
   "chapter_dir": "04-biostatistics-foundations"
 }

@@ -1,10 +1,13 @@
 {
   "title": "SIR Model Compartment Flow",
   "description": "SIR Model Compartment Flow",
-  "creator": "Dementia Education Project",
+  "creator": "Introduction to Public Health Project",
   "date": "2026-05-28",
   "subject": [
-    "dementia"
+    "public health",
+    "systems thinking",
+    "SIR model",
+    "compartmental model"
   ],
   "type": "Interactive Simulation",
   "format": "text/html",
@@ -14,8 +17,8 @@
   "library": "p5.js",
   "bloomLevel": "TBD",
   "bloomVerb": "TBD",
-  "completion_status": "scaffold",
+  "completion_status": "implemented",
   "chapter_number": 15,
-  "chapter_title": "\"Systems Thinking: Modeling and Policy\"",
+  "chapter_title": "Systems Thinking: Modeling and Policy",
   "chapter_dir": "15-systems-thinking-modeling"
 }

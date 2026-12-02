@@ -1,10 +1,11 @@
 {
   "title": "The 10 Essential Public Health Services",
   "description": "Students can identify all 10 Essential Public Health Services, assign each to its correct core function, and explain the equity mandate added in the 2020 revision.",
-  "creator": "Dementia Education Project",
+  "creator": "Introduction to Public Health Project",
   "date": "2026-05-28",
   "subject": [
-    "dementia"
+    "public health",
+    "essential public health services"
   ],
   "type": "Interactive Simulation",
   "format": "text/html",
@@ -14,7 +15,7 @@
   "library": "p5.js",
   "bloomLevel": "Remember (L1)",
   "bloomVerb": "identify",
-  "completion_status": "scaffold",
+  "completion_status": "implemented",
   "chapter_number": 1,
   "chapter_title": "Public Health Foundations",
   "chapter_dir": "01-foundations"

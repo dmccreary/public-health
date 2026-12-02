@@ -1,10 +1,13 @@
 {
   "title": "SIFT Applied to a Supplement Claim",
   "description": "SIFT Applied to a Supplement Claim",
-  "creator": "Dementia Education Project",
+  "creator": "Introduction to Public Health Project",
   "date": "2026-05-28",
   "subject": [
-    "dementia"
+    "public health",
+    "health fraud",
+    "SIFT method",
+    "dietary supplements"
   ],
   "type": "Interactive Simulation",
   "format": "text/html",
@@ -14,8 +17,8 @@
   "library": "p5.js",
   "bloomLevel": "TBD",
   "bloomVerb": "TBD",
-  "completion_status": "scaffold",
+  "completion_status": "implemented",
   "chapter_number": 20,
-  "chapter_title": "\"Health Fraud, Nutritional Misinformation, and the Supplement Industry\"",
+  "chapter_title": "Health Fraud, Nutritional Misinformation, and the Supplement Industry",
   "chapter_dir": "20-health-fraud-misinformation"
 }

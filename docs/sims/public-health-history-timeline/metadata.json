@@ -1,10 +1,11 @@
 {
   "title": "Key Milestones in Public Health History",
   "description": "Students can identify at least six pivotal events in public health history and explain what conceptual shift or institutional development each represented.",
-  "creator": "Dementia Education Project",
+  "creator": "Introduction to Public Health Project",
   "date": "2026-05-28",
   "subject": [
-    "dementia"
+    "public health",
+    "public health history"
   ],
   "type": "Interactive Simulation",
   "format": "text/html",
@@ -14,7 +15,7 @@
   "library": "vis-timeline",
   "bloomLevel": "Remember (L1)",
   "bloomVerb": "identify",
-  "completion_status": "scaffold",
+  "completion_status": "implemented",
   "chapter_number": 1,
   "chapter_title": "Public Health Foundations",
   "chapter_dir": "01-foundations"

@@ -1,10 +1,12 @@
 {
   "title": "Four-Step Risk Assessment Framework",
   "description": "Four-Step Risk Assessment Framework",
-  "creator": "Dementia Education Project",
+  "creator": "Introduction to Public Health Project",
   "date": "2026-05-28",
   "subject": [
-    "dementia"
+    "public health",
+    "environmental health",
+    "risk assessment"
   ],
   "type": "Interactive Simulation",
   "format": "text/html",
@@ -14,8 +16,8 @@
   "library": "vis-network",
   "bloomLevel": "TBD",
   "bloomVerb": "TBD",
-  "completion_status": "scaffold",
+  "completion_status": "implemented",
   "chapter_number": 6,
-  "chapter_title": "\"Environmental Health\"",
+  "chapter_title": "Environmental Health",
   "chapter_dir": "06-environmental-health"
 }

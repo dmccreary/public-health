@@ -1,10 +1,12 @@
 {
   "title": "Universal Health Coverage Cube",
   "description": "Universal Health Coverage Cube",
-  "creator": "Dementia Education Project",
+  "creator": "Introduction to Public Health Project",
   "date": "2026-05-28",
   "subject": [
-    "dementia"
+    "public health",
+    "global health",
+    "universal health coverage"
   ],
   "type": "Interactive Simulation",
   "format": "text/html",
@@ -14,8 +16,8 @@
   "library": "p5.js",
   "bloomLevel": "TBD",
   "bloomVerb": "TBD",
-  "completion_status": "scaffold",
+  "completion_status": "implemented",
   "chapter_number": 9,
-  "chapter_title": "\"Global Health\"",
+  "chapter_title": "Global Health",
   "chapter_dir": "09-global-health"
 }

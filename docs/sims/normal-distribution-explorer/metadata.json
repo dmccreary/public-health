@@ -1,10 +1,12 @@
 {
   "title": "Normal Distribution Explorer",
   "description": "Students can explain how changing the mean and standard deviation of a normal distribution affects its shape, center, and probability intervals, and identify what fraction of values fall within 1, 2, and 3 standard deviations.",
-  "creator": "Dementia Education Project",
+  "creator": "Introduction to Public Health Project",
   "date": "2026-05-28",
   "subject": [
-    "dementia"
+    "public health",
+    "biostatistics",
+    "normal distribution"
   ],
   "type": "Interactive Simulation",
   "format": "text/html",
@@ -14,8 +16,8 @@
   "library": "p5.js",
   "bloomLevel": "Understand (L2)",
   "bloomVerb": "explain",
-  "completion_status": "scaffold",
+  "completion_status": "implemented",
   "chapter_number": 4,
-  "chapter_title": "\"Biostatistics: Statistical Foundations\"",
+  "chapter_title": "Biostatistics: Statistical Foundations",
   "chapter_dir": "04-biostatistics-foundations"
 }

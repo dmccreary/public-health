@@ -1,13 +1,15 @@
 ---
 title: ICU Surge Capacity Model
 description: Stock-and-flow simulation of ICU bed occupancy under varying admission rates, length of stay, baseline beds, and surge capacity options.
-image: /sims/icu-surge-capacity/icu-surge-capacity.png
+image: sims/icu-surge-capacity/icu-surge-capacity.png
 og:image: /sims/icu-surge-capacity/icu-surge-capacity.png
 status: implemented
 library: p5.js
 bloom_level: Analyze
 hide:
   - toc
+social:
+   cards: false
 ---
 
 # ICU Surge Capacity Model

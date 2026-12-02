@@ -1,7 +1,7 @@
 ---
 title: Upstream vs. Downstream Intervention Visualizer
 description: An animated version of the public health river metaphor. Turn on upstream, midstream, and downstream levers and compare how many people become ill, are treated, and are left untreated.
-image: /sims/upstream-downstream-river/upstream-downstream-river.png
+image: sims/upstream-downstream-river/upstream-downstream-river.png
 og:image: /sims/upstream-downstream-river/upstream-downstream-river.png
 twitter:image: /sims/upstream-downstream-river/upstream-downstream-river.png
 social:

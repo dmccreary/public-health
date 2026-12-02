@@ -1,7 +1,7 @@
 ---
 title: Redlining and Health Timeline
 description: Interactive timeline from 1933 to the present. Housing policy events sit above the line and the health research that documents their consequences sits below it.
-image: /sims/redlining-health-timeline/redlining-health-timeline.png
+image: sims/redlining-health-timeline/redlining-health-timeline.png
 og:image: /sims/redlining-health-timeline/redlining-health-timeline.png
 twitter:image: /sims/redlining-health-timeline/redlining-health-timeline.png
 social:

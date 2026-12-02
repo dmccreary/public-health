@@ -1,7 +1,7 @@
 ---
 title: Environmental Justice Cumulative Burden Explorer
 description: An interactive concept map illustrating EJScreen-style cumulative burden across six archetypal U.S. communities, with clickable hotspots and a configurable burden threshold.
-image: /sims/ej-cumulative-burden/ej-cumulative-burden.png
+image: sims/ej-cumulative-burden/ej-cumulative-burden.png
 og:image: /sims/ej-cumulative-burden/ej-cumulative-burden.png
 twitter:image: /sims/ej-cumulative-burden/ej-cumulative-burden.png
 status: implemented

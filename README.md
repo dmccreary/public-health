@@ -55,18 +55,30 @@ pip install mkdocs mkdocs-material
 
 ### Build and Serve Locally
 
+This book builds with both MkDocs and [Zensical](https://zensical.org) (the
+Rust-based successor to MkDocs from the Material for MkDocs team). Zensical
+is the authoritative build for the deployed site; MkDocs remains as a
+safety-net check (`mkdocs build --strict` still catches nav/link breaks
+Zensical doesn't flag yet) during the transition.
+
 ```bash
-mkdocs build
-mkdocs serve
+# Zensical (the env the deployed site actually builds with)
+conda activate zensical
+zensical serve
+
+# MkDocs (safety-net checks only)
+conda activate mkdocs
+mkdocs build --strict
 ```
 
 Open your browser to `http://localhost:8000`.
 
 ### Deploy to GitHub Pages
 
-```bash
-mkdocs gh-deploy
-```
+Deployment is automatic: pushing to `main` triggers the
+`.github/workflows/docs.yml` GitHub Actions workflow, which runs
+`zensical build --clean` and publishes `site/` to GitHub Pages. There is no
+manual deploy step — `mkdocs gh-deploy` is no longer used.
 
 ## Repository Structure
 

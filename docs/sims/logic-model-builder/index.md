@@ -1,10 +1,12 @@
 ---
 title: Logic Model Builder
 description: Interactive five-column logic model builder for designing public health programs — add Inputs, Activities, Outputs, Outcomes, and Impact cards, draw connections to express the theory of change, and export a text summary.
-image: /sims/logic-model-builder/logic-model-builder.png
+image: sims/logic-model-builder/logic-model-builder.png
 og:image: /sims/logic-model-builder/logic-model-builder.png
 hide:
   - toc
+social:
+   cards: false
 ---
 
 # Logic Model Builder

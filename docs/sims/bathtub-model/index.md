@@ -1,10 +1,12 @@
 ---
 title: Stock-and-Flow Bathtub Model
 description: Interactive bathtub analogy illustrating stock-and-flow dynamics with an epidemic context — adjust inflow (new infections) and outflow (recoveries) rates and watch the stock of infected individuals accumulate over time.
-image: ./bathtub-model.png
+image: sims/bathtub-model/bathtub-model.png
 og:image: ./bathtub-model.png
 hide:
   - toc
+social:
+   cards: false
 ---
 
 # Stock-and-Flow Bathtub Model

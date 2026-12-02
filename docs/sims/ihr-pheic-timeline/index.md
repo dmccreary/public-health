@@ -1,10 +1,12 @@
 ---
 title: IHR Evolution and PHEIC Declarations Timeline
 description: Interactive horizontal timeline of the International Health Regulations and every Public Health Emergency of International Concern declared by WHO from 1969 through 2024.
-image: /sims/ihr-pheic-timeline/ihr-pheic-timeline.png
+image: sims/ihr-pheic-timeline/ihr-pheic-timeline.png
 og:image: /sims/ihr-pheic-timeline/ihr-pheic-timeline.png
 hide:
   - toc
+social:
+   cards: false
 ---
 
 # IHR Evolution and PHEIC Declarations Timeline

@@ -1,7 +1,7 @@
 ---
 title: Inoculation Theory Visualizer
 description: Side-by-side population simulation comparing misinformation spread in a population with no prebunking against a population where 65% have been prebunked (psychologically inoculated). Includes a Debunk Mode that demonstrates the limited reach of corrections deployed after misinformation has already spread.
-image: /sims/inoculation-theory-sim/inoculation-theory-sim.png
+image: sims/inoculation-theory-sim/inoculation-theory-sim.png
 og:image: /sims/inoculation-theory-sim/inoculation-theory-sim.png
 twitter:image: /sims/inoculation-theory-sim/inoculation-theory-sim.png
 status: implemented

@@ -8,7 +8,7 @@ description: "About Introduction to Public Health — its purpose, audience, des
 ## Welcome from Sage
 
 !!! mascot-welcome "Welcome, Investigators!"
-    <img src="../img/mascot/welcome.png" class="mascot-admonition-img" alt="Sage the crane waving welcome">
+    <img src="img/mascot/welcome.png" class="mascot-admonition-img" alt="Sage the crane waving welcome">
     Hello — I'm Sage, the crane with the clipboard. This book is your field
     notebook for understanding the health of whole populations, not just
     individual patients. Together we'll measure disease, map social

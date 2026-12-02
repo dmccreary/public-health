@@ -1,7 +1,7 @@
 ---
 title: Neglected Tropical Disease Geographic Distribution
 description: An interactive world-map MicroSim showing endemic regions for neglected tropical diseases, with per-region burden estimates, top NTDs, and preventive-chemotherapy program status.
-image: /sims/ntd-geographic-map/ntd-geographic-map.png
+image: sims/ntd-geographic-map/ntd-geographic-map.png
 og:image: /sims/ntd-geographic-map/ntd-geographic-map.png
 twitter:image: /sims/ntd-geographic-map/ntd-geographic-map.png
 status: implemented

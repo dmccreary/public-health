@@ -1,13 +1,15 @@
 ---
 title: COVID-19 SEIR Wave Simulator
 description: Interactive SEIR compartmental model for COVID-19 with variant R0, vaccination coverage, and waning immunity controls.
-image: ./covid-seir.png
+image: sims/covid-seir/covid-seir.png
 og:image: ./covid-seir.png
 hide:
   - toc
 status: implemented
 library: p5.js
 bloom_level: Analyze
+social:
+   cards: false
 ---
 
 # COVID-19 SEIR Wave Simulator

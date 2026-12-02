@@ -1,7 +1,7 @@
 ---
 title: Research Ethics Timeline
 description: Interactive timeline of research abuses and the codes and regulations written in response, from the Tuskegee study (1932) to the revised Common Rule (2018).
-image: /sims/research-ethics-timeline/research-ethics-timeline.png
+image: sims/research-ethics-timeline/research-ethics-timeline.png
 og:image: /sims/research-ethics-timeline/research-ethics-timeline.png
 twitter:image: /sims/research-ethics-timeline/research-ethics-timeline.png
 social:

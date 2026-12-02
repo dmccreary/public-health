@@ -1,7 +1,7 @@
 ---
 title: Stages of Change Visualizer
 description: Step five people through the Transtheoretical Model's Stages of Change and see the definition, motivational state, stage-matched intervention, and a smoking-cessation example for each stage.
-image: /sims/stages-of-change/stages-of-change.png
+image: sims/stages-of-change/stages-of-change.png
 og:image: /sims/stages-of-change/stages-of-change.png
 twitter:image: /sims/stages-of-change/stages-of-change.png
 social:

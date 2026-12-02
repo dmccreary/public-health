@@ -1,10 +1,12 @@
 ---
 title: Global Burden of Disease by Cause and Income Group
 description: Interactive stacked bar chart of DALY burden by cause category across World Bank income groups and WHO regions, with absolute and age-standardized views.
-image: /sims/gbd-burden-chart/gbd-burden-chart.png
+image: sims/gbd-burden-chart/gbd-burden-chart.png
 og:image: /sims/gbd-burden-chart/gbd-burden-chart.png
 hide:
   - toc
+social:
+   cards: false
 ---
 
 # Global Burden of Disease by Cause and Income Group

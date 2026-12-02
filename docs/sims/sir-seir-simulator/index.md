@@ -1,7 +1,7 @@
 ---
 title: Interactive SIR/SEIR Epidemic Simulator
 description: Solve the SIR, SEIR, SEIRD, and SEIRV compartmental models over 365 days. Adjust transmission, recovery, progression, mortality, and vaccination rates and watch R0, the herd immunity threshold, the epidemic peak, and the overshoot respond.
-image: /sims/sir-seir-simulator/sir-seir-simulator.png
+image: sims/sir-seir-simulator/sir-seir-simulator.png
 og:image: /sims/sir-seir-simulator/sir-seir-simulator.png
 twitter:image: /sims/sir-seir-simulator/sir-seir-simulator.png
 social:

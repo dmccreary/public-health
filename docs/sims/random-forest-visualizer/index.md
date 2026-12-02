@@ -1,7 +1,7 @@
 ---
 title: Random Forest Decision Tree Visualizer
 description: Set a hypothetical patient profile and see how one decision tree classifies it, how 20 different trees vote, and how the forest's majority vote becomes the prediction.
-image: /sims/random-forest-visualizer/random-forest-visualizer.png
+image: sims/random-forest-visualizer/random-forest-visualizer.png
 og:image: /sims/random-forest-visualizer/random-forest-visualizer.png
 twitter:image: /sims/random-forest-visualizer/random-forest-visualizer.png
 social:

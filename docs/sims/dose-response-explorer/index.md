@@ -1,10 +1,12 @@
 ---
 title: Dose-Response Curve Explorer
 description: Students can analyze how slope (Hill coefficient), EC50 position, and model choice (threshold vs. linear-no-threshold) determine landmark regulatory doses (NOAEL, LOAEL, Reference Dose) on a dose-response curve.
-image: ./dose-response-explorer.png
+image: sims/dose-response-explorer/dose-response-explorer.png
 og:image: ./dose-response-explorer.png
 hide:
   - toc
+social:
+   cards: false
 ---
 
 # Dose-Response Curve Explorer
